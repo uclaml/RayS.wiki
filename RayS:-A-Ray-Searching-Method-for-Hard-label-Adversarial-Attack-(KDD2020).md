@@ -1,0 +1,1 @@
+This is the repo for KDD2020 paper "RayS: A Ray Searching Method for Hard-label Adversarial Attack"
